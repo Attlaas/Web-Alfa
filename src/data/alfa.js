@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.52.0-beta «¿Y mañana?»';
+export const VERSION = '0.53.0-beta «¿Qué hay de nuevo?»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -46,7 +46,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '52', label: 'versiones entregadas' },
+  { value: '53', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -170,6 +170,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.53.0-beta',
+    name: '«¿Qué hay de nuevo?»',
+    status: 'entregada',
+    text: 'Pregúntale a ALFA «¿qué hay de nuevo?» o «¿qué versión tienes?» y te cuenta sus novedades en voz alta, leídas de su propia lista de cambios.',
+  },
   {
     version: '0.52.0-beta',
     name: '«¿Y mañana?»',

@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-53',
+    title: 'ALFA 0.53.0-beta «¿Qué hay de nuevo?»',
+    body: 'Ahora puedes preguntarle a ALFA «¿qué hay de nuevo?», «¿qué versión tienes?» o «¿qué novedades tiene la 0.50?». Te dice el nombre de la versión y lo principal que trae.\nLo lee de su propia lista de cambios, así que nunca se inventa nada, y en el móvil funciona sin el PC.',
+    tag: 'versión',
+    published_date: '2026-11-29',
+    status: 'publicado',
+  },
+  {
     id: 'v0-52',
     title: 'ALFA 0.52.0-beta «¿Y mañana?»',
     body: 'Habla con ALFA Móvil como con una persona: pregunta «¿qué tiempo hace en Sevilla?» y luego solo «¿y mañana?» o «¿y en Madrid?». Después de «¿qué tengo hoy?», «¿y esta semana?» también vale.\nSe acuerda del tema 10 minutos, y todo sin el PC.',
