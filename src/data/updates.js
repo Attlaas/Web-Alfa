@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-54',
+    title: 'ALFA 0.54.0-beta «A un clic»',
+    body: 'Cuando ALFA te recuerda algo en Windows, debajo aparecen tres botones: «POSPONER 10 MIN», «EN 1 HORA» y «HECHA ✓». Un clic y listo, sin escribir ni hablar.\nLas alarmas y temporizadores llevan «OTROS 10 MIN», y «pospónlo» por voz sigue funcionando igual.',
+    tag: 'versión',
+    published_date: '2026-11-30',
+    status: 'publicado',
+  },
+  {
     id: 'v0-53',
     title: 'ALFA 0.53.0-beta «¿Qué hay de nuevo?»',
     body: 'Ahora puedes preguntarle a ALFA «¿qué hay de nuevo?», «¿qué versión tienes?» o «¿qué novedades tiene la 0.50?». Te dice el nombre de la versión y lo principal que trae.\nLo lee de su propia lista de cambios, así que nunca se inventa nada, y en el móvil funciona sin el PC.',
