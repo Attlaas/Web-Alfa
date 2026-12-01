@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.54.0-beta «A un clic»';
+export const VERSION = '0.55.0-beta «Lista de la compra»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -46,7 +46,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '54', label: 'versiones entregadas' },
+  { value: '55', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -170,6 +170,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.55.0-beta',
+    name: '«Lista de la compra»',
+    status: 'entregada',
+    text: 'ALFA lleva tu lista de la compra por voz, la misma en el PC y en el móvil, y en el súper funciona sin el PC.',
+  },
   {
     version: '0.54.0-beta',
     name: '«A un clic»',
