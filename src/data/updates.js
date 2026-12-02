@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-56',
+    title: 'ALFA 0.56.0-beta «Carrito»',
+    body: 'La lista de la compra ahora también se ve en Windows. Menú → «COMPRA» abre un panel con todo lo apuntado: clic en una cosa para tacharla, escribe abajo para añadir y VACIAR para empezar de cero.\nSi añades algo por voz o desde el móvil, el panel se actualiza solo. Y en la web hay por fin una captura real de ALFA.',
+    tag: 'versión',
+    published_date: '2026-12-02',
+    status: 'publicado',
+  },
+  {
     id: 'v0-55',
     title: 'ALFA 0.55.0-beta «Lista de la compra»',
     body: 'Dile a ALFA «añade leche y pan a la lista de la compra» y luego, en el súper, pregúntale al móvil «¿qué hay en la lista?». Con «ya he comprado el pan» lo tacha.\nLa lista es la misma en el PC y en el móvil, no repite lo que ya está apuntado y el móvil la lleva sin el PC.',

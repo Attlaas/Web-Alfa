@@ -5,6 +5,7 @@ import Hero from '@/components/site/Hero';
 import Marquee from '@/components/site/Marquee';
 import Capabilities from '@/components/site/Capabilities';
 import UnderTheHood from '@/components/site/UnderTheHood';
+import EnPantalla from '@/components/site/EnPantalla';
 import HumanAi from '@/components/site/HumanAi';
 import JoinTeam from '@/components/site/JoinTeam';
 import FundingUse from '@/components/site/FundingUse';
@@ -63,6 +64,7 @@ export default function Home() {
               </div>
             </section>
             <Capabilities />
+            <EnPantalla />
             <UnderTheHood />
             <HumanAi />
             <JoinTeam />

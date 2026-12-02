@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.55.0-beta «Lista de la compra»';
+export const VERSION = '0.56.0-beta «Carrito»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -43,10 +43,11 @@ export const IMAGES = {
   hero: `${IMG}hero.jpg`,
   hood: `${IMG}hood.jpg`,
   team: `${IMG}team.jpg`,
+  capturaCompra: `${IMG}captura-compra.jpg`,
 };
 
 export const HERO_STATS = [
-  { value: '55', label: 'versiones entregadas' },
+  { value: '56', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -170,6 +171,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.56.0-beta',
+    name: '«Carrito»',
+    status: 'entregada',
+    text: 'Panel de la lista de la compra en Windows: tacha con un clic, añade escribiendo y se actualiza solo si añades algo por voz o desde el móvil.',
+  },
   {
     version: '0.55.0-beta',
     name: '«Lista de la compra»',
