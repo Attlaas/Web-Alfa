@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-57',
+    title: 'ALFA 0.57.0-beta «Parte completo»',
+    body: 'Pregunta «¿qué tengo hoy?» y ALFA termina con «En la lista de la compra tienes 3 cosas: leche, pan y huevos». También lo dice en el saludo de la mañana y en el repaso de la noche, en el PC y en el móvil.\nY un arreglo: los botones de los recordatorios ya no se parten en dos líneas. En «Así se ve ALFA» hay una captura nueva con ellos.',
+    tag: 'versión',
+    published_date: '2026-12-03',
+    status: 'publicado',
+  },
+  {
     id: 'v0-56',
     title: 'ALFA 0.56.0-beta «Carrito»',
     body: 'La lista de la compra ahora también se ve en Windows. Menú → «COMPRA» abre un panel con todo lo apuntado: clic en una cosa para tacharla, escribe abajo para añadir y VACIAR para empezar de cero.\nSi añades algo por voz o desde el móvil, el panel se actualiza solo. Y en la web hay por fin una captura real de ALFA.',

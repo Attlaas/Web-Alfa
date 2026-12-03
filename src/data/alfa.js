@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.56.0-beta «Carrito»';
+export const VERSION = '0.57.0-beta «Parte completo»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -44,10 +44,11 @@ export const IMAGES = {
   hood: `${IMG}hood.jpg`,
   team: `${IMG}team.jpg`,
   capturaCompra: `${IMG}captura-compra.jpg`,
+  capturaAviso: `${IMG}captura-aviso.jpg`,
 };
 
 export const HERO_STATS = [
-  { value: '56', label: 'versiones entregadas' },
+  { value: '57', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -171,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.57.0-beta',
+    name: '«Parte completo»',
+    status: 'entregada',
+    text: 'El resumen del día, el saludo de la mañana y el repaso de la noche te recuerdan lo que hay en la lista de la compra.',
+  },
   {
     version: '0.56.0-beta',
     name: '«Carrito»',
