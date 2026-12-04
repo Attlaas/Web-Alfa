@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-58',
+    title: 'ALFA 0.58.0-beta «Lo de siempre»',
+    body: 'ALFA ya se acuerda de lo que compras. Cada vez que tachas algo como comprado lo anota, y cuando quieras dile «añade lo de siempre a la lista»: apunta de golpe lo que compras a menudo, sin repetir lo que ya está.\n¿No recuerdas qué sueles llevar? Pregúntale «¿qué suelo comprar?». Funciona igual en el PC y en el móvil.',
+    tag: 'versión',
+    published_date: '2026-12-04',
+    status: 'publicado',
+  },
+  {
     id: 'v0-57',
     title: 'ALFA 0.57.0-beta «Parte completo»',
     body: 'Pregunta «¿qué tengo hoy?» y ALFA termina con «En la lista de la compra tienes 3 cosas: leche, pan y huevos». También lo dice en el saludo de la mañana y en el repaso de la noche, en el PC y en el móvil.\nY un arreglo: los botones de los recordatorios ya no se parten en dos líneas. En «Así se ve ALFA» hay una captura nueva con ellos.',
