@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.58.0-beta «Lo de siempre»';
+export const VERSION = '0.59.0-beta «Al peso»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '58', label: 'versiones entregadas' },
+  { value: '59', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.59.0-beta',
+    name: '«Al peso»',
+    status: 'entregada',
+    text: 'La lista de la compra entiende cantidades («2 litros de leche», «una docena de huevos») y las cambia sin duplicar.',
+  },
   {
     version: '0.58.0-beta',
     name: '«Lo de siempre»',

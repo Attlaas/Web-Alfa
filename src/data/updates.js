@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-59',
+    title: 'ALFA 0.59.0-beta «Al peso»',
+    body: 'Ahora puedes decirle a ALFA cuánto: «añade 2 litros de leche, una docena de huevos y 1 kilo y medio de patatas a la lista».\nSi la leche ya estaba apuntada, cambia la cantidad en vez de repetirla, y «lo de siempre» recuerda cuánto sueles comprar. En el PC y en el móvil.',
+    tag: 'versión',
+    published_date: '2026-12-05',
+    status: 'publicado',
+  },
+  {
     id: 'v0-58',
     title: 'ALFA 0.58.0-beta «Lo de siempre»',
     body: 'ALFA ya se acuerda de lo que compras. Cada vez que tachas algo como comprado lo anota, y cuando quieras dile «añade lo de siempre a la lista»: apunta de golpe lo que compras a menudo, sin repetir lo que ya está.\n¿No recuerdas qué sueles llevar? Pregúntale «¿qué suelo comprar?». Funciona igual en el PC y en el móvil.',
