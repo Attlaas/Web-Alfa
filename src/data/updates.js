@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-60',
+    title: 'ALFA 0.60.0-beta «Por pasillos»',
+    body: 'Con la lista larga, «¿qué hay en la lista?» ya no suelta todo de golpe: lo dice por secciones del súper. «Fruta y verdura: plátanos y tomates. Panadería: pan. Lácteos y huevos: leche…».\nEl panel COMPRA de Windows también la agrupa con títulos, en el orden en que se recorre la tienda. ALFA reconoce la sección al instante y sin internet.',
+    tag: 'versión',
+    published_date: '2026-12-06',
+    status: 'publicado',
+  },
+  {
     id: 'v0-59',
     title: 'ALFA 0.59.0-beta «Al peso»',
     body: 'Ahora puedes decirle a ALFA cuánto: «añade 2 litros de leche, una docena de huevos y 1 kilo y medio de patatas a la lista».\nSi la leche ya estaba apuntada, cambia la cantidad en vez de repetirla, y «lo de siempre» recuerda cuánto sueles comprar. En el PC y en el móvil.',
