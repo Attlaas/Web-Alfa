@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-61',
+    title: 'ALFA 0.61.0-beta «Cada cosa en su sitio»',
+    body: '¿ALFA no sabe dónde van las pilas en tu súper? Díselo: «las pilas van en droguería» o «el tofu está en lácteos». Desde ese momento la lista por pasillos y el panel COMPRA las ponen en su sitio.\nEntiende frutería, carnicería, droguería, perfumería o farmacia, y no se confunde con la charla: «las llaves están en el cajón» no toca la lista.',
+    tag: 'versión',
+    published_date: '2026-12-07',
+    status: 'publicado',
+  },
+  {
     id: 'v0-60',
     title: 'ALFA 0.60.0-beta «Por pasillos»',
     body: 'Con la lista larga, «¿qué hay en la lista?» ya no suelta todo de golpe: lo dice por secciones del súper. «Fruta y verdura: plátanos y tomates. Panadería: pan. Lácteos y huevos: leche…».\nEl panel COMPRA de Windows también la agrupa con títulos, en el orden en que se recorre la tienda. ALFA reconoce la sección al instante y sin internet.',
