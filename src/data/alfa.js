@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.62.0-beta «Mismo súper»';
+export const VERSION = '0.63.0-beta «Entre los dos»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '62', label: 'versiones entregadas' },
+  { value: '63', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.63.0-beta',
+    name: '«Entre los dos»',
+    status: 'entregada',
+    text: '«Lo de siempre» suma lo que compras en el PC y en el móvil, sin duplicar nada al sincronizar.',
+  },
   {
     version: '0.62.0-beta',
     name: '«Mismo súper»',
