@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-64',
+    title: 'ALFA 0.64.0-beta «Antes de que falte»',
+    body: 'ALFA ya sabe cada cuánto compras cada cosa. Si la leche la compras cada semana y hace ocho días de la última, el «buenos días» te lo recuerda: «Por costumbre, puede que te toque comprar leche».\nPregúntale «¿qué me toca comprar?» o dile «apunta lo que toca», en el PC o en el móvil.',
+    tag: 'versión',
+    published_date: '2026-12-10',
+    status: 'publicado',
+  },
+  {
     id: 'v0-63',
     title: 'ALFA 0.63.0-beta «Entre los dos»',
     body: '¿Tachas la leche en el móvil una semana y en el PC la siguiente? Ahora ALFA lo junta: «lo de siempre» suma lo que compras en los dos dispositivos y recuerda la cantidad de la última vez.\nSincronizar varias veces no duplica nada: cada dispositivo comparte solo lo suyo.',
