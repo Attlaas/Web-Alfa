@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-65',
+    title: 'ALFA 0.65.0-beta «A la vista»',
+    body: 'Lo que toca comprar ya no solo se oye: el panel COMPRA del PC lo enseña bajo la lista («+ leche · cada semana, hace 8 días») y con un clic queda apuntado.\nY con la lista vacía aparece el botón «LO DE SIEMPRE», que la llena de golpe con lo que sueles comprar.',
+    tag: 'versión',
+    published_date: '2026-12-11',
+    status: 'publicado',
+  },
+  {
     id: 'v0-64',
     title: 'ALFA 0.64.0-beta «Antes de que falte»',
     body: 'ALFA ya sabe cada cuánto compras cada cosa. Si la leche la compras cada semana y hace ocho días de la última, el «buenos días» te lo recuerda: «Por costumbre, puede que te toque comprar leche».\nPregúntale «¿qué me toca comprar?» o dile «apunta lo que toca», en el PC o en el móvil.',
