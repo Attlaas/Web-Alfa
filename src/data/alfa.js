@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.65.0-beta «A la vista»';
+export const VERSION = '0.66.0-beta «Aviso de bolsillo»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '65', label: 'versiones entregadas' },
+  { value: '66', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.66.0-beta',
+    name: '«Aviso de bolsillo»',
+    status: 'entregada',
+    text: 'El móvil te avisa con una notificación de lo que toca comprar, una vez al día.',
+  },
   {
     version: '0.65.0-beta',
     name: '«A la vista»',

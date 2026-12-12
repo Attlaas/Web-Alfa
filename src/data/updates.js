@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-66',
+    title: 'ALFA 0.66.0-beta «Aviso de bolsillo»',
+    body: 'Lo que toca comprar, ahora en el bolsillo: ALFA Móvil te manda una notificación al día («Por costumbre, puede que te toque comprar leche…»), justo donde la ves cuando vas al súper.\nSolo de 9:00 a 21:00, una vez al día y nunca de lo que ya está en la lista. Funciona sin el PC.',
+    tag: 'versión',
+    published_date: '2026-12-12',
+    status: 'publicado',
+  },
+  {
     id: 'v0-65',
     title: 'ALFA 0.65.0-beta «A la vista»',
     body: 'Lo que toca comprar ya no solo se oye: el panel COMPRA del PC lo enseña bajo la lista («+ leche · cada semana, hace 8 días») y con un clic queda apuntado.\nY con la lista vacía aparece el botón «LO DE SIEMPRE», que la llena de golpe con lo que sueles comprar.',
