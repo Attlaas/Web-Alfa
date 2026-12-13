@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.66.0-beta «Aviso de bolsillo»';
+export const VERSION = '0.67.0-beta «Sin agobios»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '66', label: 'versiones entregadas' },
+  { value: '67', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.67.0-beta',
+    name: '«Sin agobios»',
+    status: 'entregada',
+    text: '«No me avises de la compra» y ALFA deja de recordártelo por su cuenta; preguntar sigue funcionando.',
+  },
   {
     version: '0.66.0-beta',
     name: '«Aviso de bolsillo»',

@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-67',
+    title: 'ALFA 0.67.0-beta «Sin agobios»',
+    body: 'Un asistente que avisa también tiene que saber callarse. Dile «no me avises de la compra» y ALFA deja de recordarte lo que toca comprar: ni en el buenos días ni con notificaciones en el móvil.\nSi quieres saberlo, pregunta «¿qué me toca comprar?». Y «avísame de lo que toca comprar» lo vuelve a encender, en cada dispositivo por separado.',
+    tag: 'versión',
+    published_date: '2026-12-13',
+    status: 'publicado',
+  },
+  {
     id: 'v0-66',
     title: 'ALFA 0.66.0-beta «Aviso de bolsillo»',
     body: 'Lo que toca comprar, ahora en el bolsillo: ALFA Móvil te manda una notificación al día («Por costumbre, puede que te toque comprar leche…»), justo donde la ves cuando vas al súper.\nSolo de 9:00 a 21:00, una vez al día y nunca de lo que ya está en la lista. Funciona sin el PC.',
