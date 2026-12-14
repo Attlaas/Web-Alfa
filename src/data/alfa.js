@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.67.0-beta «Sin agobios»';
+export const VERSION = '0.68.0-beta «Memoria de bolsillo»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '67', label: 'versiones entregadas' },
+  { value: '68', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.68.0-beta',
+    name: '«Memoria de bolsillo»',
+    status: 'entregada',
+    text: 'El móvil recuerda lo que le cuentas sin el PC: «recuerda que mi coche es azul», «¿qué sabes de mí?».',
+  },
   {
     version: '0.67.0-beta',
     name: '«Sin agobios»',

@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-68',
+    title: 'ALFA 0.68.0-beta «Memoria de bolsillo»',
+    body: 'ALFA Móvil ya recuerda lo que le cuentas aunque el PC esté apagado: «recuerda que mi coche es azul», «¿qué sabes de mí?», «olvida lo del coche».\nEs la misma memoria que la del PC, así que lo que le dices en el móvil lo sabe ALFA en Windows al sincronizar. Y no se lía con los recordatorios: «recuérdame…» sigue siendo una tarea.',
+    tag: 'versión',
+    published_date: '2026-12-14',
+    status: 'publicado',
+  },
+  {
     id: 'v0-67',
     title: 'ALFA 0.67.0-beta «Sin agobios»',
     body: 'Un asistente que avisa también tiene que saber callarse. Dile «no me avises de la compra» y ALFA deja de recordarte lo que toca comprar: ni en el buenos días ni con notificaciones en el móvil.\nSi quieres saberlo, pregunta «¿qué me toca comprar?». Y «avísame de lo que toca comprar» lo vuelve a encender, en cada dispositivo por separado.',
