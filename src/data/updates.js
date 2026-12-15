@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-69',
+    title: 'ALFA 0.69.0-beta «Memoria fiel»',
+    body: 'Un modelo pequeño a veces apunta las cosas a su manera. Desde hoy, en el PC, «recuerda que…», «¿qué sabes de mí?» y «olvida lo de…» los hace ALFA directamente, con las mismas frases que el móvil: guarda lo que dijiste tal cual y responde al instante.\nNada se guarda dos veces, y lo que no sabe lo sigue contestando el modelo.',
+    tag: 'versión',
+    published_date: '2026-12-15',
+    status: 'publicado',
+  },
+  {
     id: 'v0-68',
     title: 'ALFA 0.68.0-beta «Memoria de bolsillo»',
     body: 'ALFA Móvil ya recuerda lo que le cuentas aunque el PC esté apagado: «recuerda que mi coche es azul», «¿qué sabes de mí?», «olvida lo del coche».\nEs la misma memoria que la del PC, así que lo que le dices en el móvil lo sabe ALFA en Windows al sincronizar. Y no se lía con los recordatorios: «recuérdame…» sigue siendo una tarea.',
