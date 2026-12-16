@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.69.0-beta «Memoria fiel»';
+export const VERSION = '0.70.0-beta «Fechas que importan»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '69', label: 'versiones entregadas' },
+  { value: '70', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.70.0-beta',
+    name: '«Fechas que importan»',
+    status: 'entregada',
+    text: 'Cumpleaños y aniversarios guardados en la memoria salen a tiempo: en el buenos días, en el repaso de la noche y en una notificación del móvil.',
+  },
   {
     version: '0.69.0-beta',
     name: '«Memoria fiel»',
