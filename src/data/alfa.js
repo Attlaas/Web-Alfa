@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.70.0-beta «Fechas que importan»';
+export const VERSION = '0.71.0-beta «Cumpleaños a mano»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '70', label: 'versiones entregadas' },
+  { value: '71', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.71.0-beta',
+    name: '«Cumpleaños a mano»',
+    status: 'entregada',
+    text: 'Pregunta «¿qué cumpleaños hay esta semana?» o «¿cuándo es el cumpleaños de mi madre?», y apaga los avisos con una frase.',
+  },
   {
     version: '0.70.0-beta',
     name: '«Fechas que importan»',

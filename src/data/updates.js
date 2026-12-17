@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-71',
+    title: 'ALFA 0.71.0-beta «Cumpleaños a mano»',
+    body: 'Los cumpleaños que le cuentas a ALFA ya se pueden consultar cuando quieras: «¿qué cumpleaños hay esta semana?», «¿cuándo cumple años Ana?», «¿cuándo es mi cumpleaños?». Si no lo tiene apuntado, te lo dice en vez de inventarlo.\nY si prefieres que no te los recuerde por su cuenta, basta con «no me avises de los cumpleaños». Igual en el PC y en el móvil.',
+    tag: 'versión',
+    published_date: '2026-12-17',
+    status: 'publicado',
+  },
+  {
     id: 'v0-70',
     title: 'ALFA 0.70.0-beta «Fechas que importan»',
     body: 'Cuéntale a ALFA «recuerda que el cumpleaños de mi madre es el 3 de marzo» y no se le pasará: el buenos días lo dice esa semana («El viernes es el cumpleaños de tu madre»), el repaso de la noche avisa la víspera y el móvil manda una notificación el día antes y el mismo día.\nY el día de tu cumpleaños, te felicita. Solo con cumpleaños, aniversarios y santos: el resto de lo que recuerda no sale por su cuenta.',
