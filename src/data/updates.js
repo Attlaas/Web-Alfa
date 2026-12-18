@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-72',
+    title: 'ALFA 0.72.0-beta «Lo que sé de ti»',
+    body: 'Cuanto más le cuentas a ALFA, más larga se hacía la respuesta a «¿qué sabes de mí?». Desde hoy va ordenada por temas: fechas, familia, mascotas, gustos, salud, trabajo, casa.\nY puedes preguntar por uno solo: «¿qué sabes de mi familia?» encuentra a tu hermana aunque nunca dijeras la palabra «familia». Igual en el PC y en el móvil.',
+    tag: 'versión',
+    published_date: '2026-12-18',
+    status: 'publicado',
+  },
+  {
     id: 'v0-71',
     title: 'ALFA 0.71.0-beta «Cumpleaños a mano»',
     body: 'Los cumpleaños que le cuentas a ALFA ya se pueden consultar cuando quieras: «¿qué cumpleaños hay esta semana?», «¿cuándo cumple años Ana?», «¿cuándo es mi cumpleaños?». Si no lo tiene apuntado, te lo dice en vez de inventarlo.\nY si prefieres que no te los recuerde por su cuenta, basta con «no me avises de los cumpleaños». Igual en el PC y en el móvil.',

@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.71.0-beta «Cumpleaños a mano»';
+export const VERSION = '0.72.0-beta «Lo que sé de ti»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '71', label: 'versiones entregadas' },
+  { value: '72', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.72.0-beta',
+    name: '«Lo que sé de ti»',
+    status: 'entregada',
+    text: '«¿Qué sabes de mí?» responde ordenado por temas (familia, gustos, salud…), y puedes preguntar por uno: «¿qué sabes de mi familia?».',
+  },
   {
     version: '0.71.0-beta',
     name: '«Cumpleaños a mano»',
