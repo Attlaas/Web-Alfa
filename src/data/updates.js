@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-73',
+    title: 'ALFA 0.73.0-beta «Corregido»',
+    body: 'Todos nos equivocamos al contar algo. Ahora basta con decirlo: «no, mi hermana se llama Lucía, no Lucas», «corrige: mi coche es rojo» o «me equivoqué, vivo en Vigo». ALFA cambia lo que tenía y te dice qué ha cambiado.\nNo toca lo que no debe: corregir dónde vives tú no cambia dónde vive tu hermana. Y si duda entre dos cosas, pregunta.',
+    tag: 'versión',
+    published_date: '2026-12-19',
+    status: 'publicado',
+  },
+  {
     id: 'v0-72',
     title: 'ALFA 0.72.0-beta «Lo que sé de ti»',
     body: 'Cuanto más le cuentas a ALFA, más larga se hacía la respuesta a «¿qué sabes de mí?». Desde hoy va ordenada por temas: fechas, familia, mascotas, gustos, salud, trabajo, casa.\nY puedes preguntar por uno solo: «¿qué sabes de mi familia?» encuentra a tu hermana aunque nunca dijeras la palabra «familia». Igual en el PC y en el móvil.',
