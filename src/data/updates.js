@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-75',
+    title: 'ALFA 0.75.0-beta «Ojo con eso»',
+    body: '«Apunta cacahuetes en la lista»… a quien es alérgico. Ahora ALFA te avisa: «Ojo con cacahuetes: me contaste que eres alérgico a los cacahuetes».\nEntiende alergias, intolerancias (la lactosa avisa de leche, yogur o queso) y dietas vegetarianas, veganas o sin gluten. Lo que lleva «sin» no salta, y lo de tu familia no cuenta como tuyo. Funciona igual en el PC y en el móvil, sin conexión.',
+    tag: 'versión',
+    published_date: '2026-12-24',
+    status: 'publicado',
+  },
+  {
     id: 'v0-74',
     title: 'ALFA 0.74.0-beta «Con tacto»',
     body: 'Recordar está bien; usarlo con cabeza es mejor. Si le has contado a ALFA que eres alérgico a los cacahuetes o que eres vegetariano, lo tiene presente en recetas, planes, regalos y compras sin que se lo repitas, y te avisa si algo choca con ello.\nY cuando preguntas «¿qué le regalo a mi hermana?», ALFA tiene a mano lo que le contaste de ella («le encanta leer»). Un simple «hola» no saca tus recuerdos: solo lo que viene al caso.',
