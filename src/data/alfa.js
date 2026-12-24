@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.73.0-beta «Corregido»';
+export const VERSION = '0.74.0-beta «Con tacto»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '73', label: 'versiones entregadas' },
+  { value: '74', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.74.0-beta',
+    name: '«Con tacto»',
+    status: 'entregada',
+    text: 'Si le has contado que eres alérgico o vegetariano, ALFA lo tiene presente en todo lo que te propone. Y usa lo que sabe de ti cuando viene al caso.',
+  },
   {
     version: '0.73.0-beta',
     name: '«Corregido»',

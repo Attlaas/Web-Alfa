@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-74',
+    title: 'ALFA 0.74.0-beta «Con tacto»',
+    body: 'Recordar está bien; usarlo con cabeza es mejor. Si le has contado a ALFA que eres alérgico a los cacahuetes o que eres vegetariano, lo tiene presente en recetas, planes, regalos y compras sin que se lo repitas, y te avisa si algo choca con ello.\nY cuando preguntas «¿qué le regalo a mi hermana?», ALFA tiene a mano lo que le contaste de ella («le encanta leer»). Un simple «hola» no saca tus recuerdos: solo lo que viene al caso.',
+    tag: 'versión',
+    published_date: '2026-12-24',
+    status: 'publicado',
+  },
+  {
     id: 'v0-73',
     title: 'ALFA 0.73.0-beta «Corregido»',
     body: 'Todos nos equivocamos al contar algo. Ahora basta con decirlo: «no, mi hermana se llama Lucía, no Lucas», «corrige: mi coche es rojo» o «me equivoqué, vivo en Vigo». ALFA cambia lo que tenía y te dice qué ha cambiado.\nNo toca lo que no debe: corregir dónde vives tú no cambia dónde vive tu hermana. Y si duda entre dos cosas, pregunta.',
