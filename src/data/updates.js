@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-76',
+    title: 'ALFA 0.76.0-beta «¿Puedo comer esto?»',
+    body: 'Feliz Navidad 🎄. En plena comida familiar, pregúntale a ALFA «¿puedo comer gambas?» o «¿puedo tomar turrón?». Si le contaste que tienes alergia al marisco o a los frutos secos, te dirá «Mejor no» y por qué; si no choca con nada, «Que yo sepa, sí».\nAdemás entiende familias de alimentos: el marisco son gambas, mejillones o calamares; los frutos secos, almendras, nueces o turrón. La lista de la compra también avisa con ellas. En el PC y en el móvil, sin conexión.',
+    tag: 'versión',
+    published_date: '2026-12-25',
+    status: 'publicado',
+  },
+  {
     id: 'v0-75',
     title: 'ALFA 0.75.0-beta «Ojo con eso»',
     body: '«Apunta cacahuetes en la lista»… a quien es alérgico. Ahora ALFA te avisa: «Ojo con cacahuetes: me contaste que eres alérgico a los cacahuetes».\nEntiende alergias, intolerancias (la lactosa avisa de leche, yogur o queso) y dietas vegetarianas, veganas o sin gluten. Lo que lleva «sin» no salta, y lo de tu familia no cuenta como tuyo. Funciona igual en el PC y en el móvil, sin conexión.',

@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.75.0-beta «Ojo con eso»';
+export const VERSION = '0.76.0-beta «¿Puedo comer esto?»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '75', label: 'versiones entregadas' },
+  { value: '76', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.76.0-beta',
+    name: '«¿Puedo comer esto?»',
+    status: 'entregada',
+    text: 'Pregúntale «¿puedo comer gambas?» y ALFA te contesta según tus alergias y tu dieta. Ya sabe que el marisco incluye las gambas y los frutos secos, el turrón.',
+  },
   {
     version: '0.75.0-beta',
     name: '«Ojo con eso»',
