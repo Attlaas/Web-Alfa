@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.76.0-beta «¿Puedo comer esto?»';
+export const VERSION = '0.77.0-beta «Los tuyos también»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '76', label: 'versiones entregadas' },
+  { value: '77', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.77.0-beta',
+    name: '«Los tuyos también»',
+    status: 'entregada',
+    text: 'ALFA recuerda también la salud de tu familia y tus mascotas: «¿puede comer gambas mi hermana?» → «Mejor no: me contaste que es alérgica al marisco».',
+  },
   {
     version: '0.76.0-beta',
     name: '«¿Puedo comer esto?»',

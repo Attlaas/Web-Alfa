@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-77',
+    title: 'ALFA 0.77.0-beta «Los tuyos también»',
+    body: 'Cocinar para otros también cuenta. Si le contaste a ALFA «mi hermana es alérgica al marisco» o «mi perro no puede comer chocolate», ahora puedes preguntarle «¿puede comer gambas mi hermana?» y te responde con lo que sabe.\nSi no sabe nada de la salud de esa persona, te lo dice en vez de inventar. Y cuando le pides ideas para cocinar para tu familia, las tiene en cuenta. Lo de los demás no se mezcla con lo tuyo.',
+    tag: 'versión',
+    published_date: '2026-12-26',
+    status: 'publicado',
+  },
+  {
     id: 'v0-76',
     title: 'ALFA 0.76.0-beta «¿Puedo comer esto?»',
     body: 'Feliz Navidad 🎄. En plena comida familiar, pregúntale a ALFA «¿puedo comer gambas?» o «¿puedo tomar turrón?». Si le contaste que tienes alergia al marisco o a los frutos secos, te dirá «Mejor no» y por qué; si no choca con nada, «Que yo sepa, sí».\nAdemás entiende familias de alimentos: el marisco son gambas, mejillones o calamares; los frutos secos, almendras, nueces o turrón. La lista de la compra también avisa con ellas. En el PC y en el móvil, sin conexión.',
