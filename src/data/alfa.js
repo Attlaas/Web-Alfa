@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.77.0-beta «Los tuyos también»';
+export const VERSION = '0.78.0-beta «Al grano»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '77', label: 'versiones entregadas' },
+  { value: '78', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.78.0-beta',
+    name: '«Al grano»',
+    status: 'entregada',
+    text: 'El saludo de la mañana se queda en unos 25 segundos: lo importante siempre, lo demás solo si cabe. Los lunes, la semana sin repetir lo de hoy.',
+  },
   {
     version: '0.77.0-beta',
     name: '«Los tuyos también»',
