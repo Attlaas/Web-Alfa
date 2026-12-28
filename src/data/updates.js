@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-79',
+    title: 'ALFA 0.79.0-beta «A tu medida»',
+    body: 'Cada uno se levanta a su manera. Si por las mañanas solo quieres lo justo, dile a ALFA «quiero el saludo corto» o «salúdame solo con lo importante»: la fecha, los cumpleaños, el tiempo y tus tareas, y ya.\nSi lo echas de menos, «saludo completo» y vuelve a contarte también la compra, lo que hay que reponer y una noticia. Lo entiende el código, así que funciona a la primera.',
+    tag: 'versión',
+    published_date: '2026-12-28',
+    status: 'publicado',
+  },
+  {
     id: 'v0-78',
     title: 'ALFA 0.78.0-beta «Al grano»',
     body: 'Con tantas novedades (cumpleaños, lista de la compra, cosas por reponer, noticias…), el saludo de la mañana se estaba haciendo largo. Ahora tiene un tope de unos 25 segundos: los cumpleaños, el tiempo y tus tareas se dicen siempre, y lo demás solo si cabe.\nLos lunes, el repaso de la semana ya no repite lo de hoy: «Y el resto de la semana: mañana, dentista; el miércoles, gimnasio».',
