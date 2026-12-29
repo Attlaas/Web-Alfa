@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.79.0-beta «A tu medida»';
+export const VERSION = '0.80.0-beta «Mi año con ALFA»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '79', label: 'versiones entregadas' },
+  { value: '80', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.80.0-beta',
+    name: '«Mi año con ALFA»',
+    status: 'entregada',
+    text: 'Versión 80. Pregúntale «¿cómo ha ido mi año?» y ALFA te resume vuestro año juntos: conversaciones, tareas, lo que le has contado y lo que más compras.',
+  },
   {
     version: '0.79.0-beta',
     name: '«A tu medida»',

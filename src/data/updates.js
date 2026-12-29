@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-80',
+    title: 'ALFA 0.80.0-beta «Mi año con ALFA»',
+    body: 'Llegamos a la versión 80 justo antes de acabar el año. Para celebrarlo, pregúntale a ALFA «¿cómo ha ido mi año?» o «resumen del año». Te contará cuántas veces habéis hablado y desde cuándo, cuántas tareas has apuntado y terminado, cuántas cosas le has contado de ti y lo que más has comprado.\nNo se inventa ninguna cifra: lo cuenta el código con lo que ya tiene guardado en tu PC o en tu móvil. Y funciona sin conexión.',
+    tag: 'versión',
+    published_date: '2026-12-29',
+    status: 'publicado',
+  },
+  {
     id: 'v0-79',
     title: 'ALFA 0.79.0-beta «A tu medida»',
     body: 'Cada uno se levanta a su manera. Si por las mañanas solo quieres lo justo, dile a ALFA «quiero el saludo corto» o «salúdame solo con lo importante»: la fecha, los cumpleaños, el tiempo y tus tareas, y ya.\nSi lo echas de menos, «saludo completo» y vuelve a contarte también la compra, lo que hay que reponer y una noticia. Lo entiende el código, así que funciona a la primera.',
