@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.80.0-beta «Mi año con ALFA»';
+export const VERSION = '0.81.0-beta «Buenas noches, al grano»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '80', label: 'versiones entregadas' },
+  { value: '81', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.81.0-beta',
+    name: '«Buenas noches, al grano»',
+    status: 'entregada',
+    text: 'El repaso de la noche también se puede pedir corto, y los cumpleaños de mañana van lo primero.',
+  },
   {
     version: '0.80.0-beta',
     name: '«Mi año con ALFA»',
