@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.81.0-beta «Buenas noches, al grano»';
+export const VERSION = '0.82.0-beta «Feliz 2027»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '81', label: 'versiones entregadas' },
+  { value: '82', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.82.0-beta',
+    name: '«Feliz 2027»',
+    status: 'entregada',
+    text: 'ALFA felicita los días señalados (Nochebuena, Navidad, Año Nuevo, Reyes) y en enero te ofrece el resumen del año que acaba de terminar.',
+  },
   {
     version: '0.81.0-beta',
     name: '«Buenas noches, al grano»',

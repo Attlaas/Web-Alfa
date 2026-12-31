@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-82',
+    title: 'ALFA 0.82.0-beta «Feliz 2027»',
+    body: 'Mañana, al encender el PC, ALFA te dará los buenos días con un «¡Feliz 2027!» y te ofrecerá el resumen de tu 2026 («¿cómo fue mi 2026?»). También felicita la Nochebuena, la Navidad y el día de Reyes, y en Nochevieja te recuerda que puedes pedirle tu año.\nGracias por acompañar a ALFA en sus primeras 82 versiones. ¡Feliz año nuevo! 🥂',
+    tag: 'versión',
+    published_date: '2026-12-31',
+    status: 'publicado',
+  },
+  {
     id: 'v0-81',
     title: 'ALFA 0.81.0-beta «Buenas noches, al grano»',
     body: 'Si le pediste a ALFA el «saludo corto», ahora también el repaso de la noche va al grano: lo que te queda de hoy, los cumpleaños de mañana, el tiempo y tus tareas, sin la lista de la compra.\nY lo que más importa va primero: «Mañana es el cumpleaños de tu madre» abre el repaso en vez de cerrarlo.',
