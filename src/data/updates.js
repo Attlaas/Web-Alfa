@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-83',
+    title: 'ALFA 0.83.0-beta «También en el móvil»',
+    body: '¡Feliz 2027! Ahora también el móvil felicita los días señalados: el Año Nuevo, Reyes, Nochebuena, Navidad y Nochevieja llegan como un aviso al día, junto a los cumpleaños que ALFA recuerda.\nHoy te recordará que puedes preguntarle «¿cómo fue mi 2026?». Y si le dijiste «no me avises de los cumpleaños», tampoco te felicitará las fiestas.',
+    tag: 'versión',
+    published_date: '2027-01-01',
+    status: 'publicado',
+  },
+  {
     id: 'v0-82',
     title: 'ALFA 0.82.0-beta «Feliz 2027»',
     body: 'Mañana, al encender el PC, ALFA te dará los buenos días con un «¡Feliz 2027!» y te ofrecerá el resumen de tu 2026 («¿cómo fue mi 2026?»). También felicita la Nochebuena, la Navidad y el día de Reyes, y en Nochevieja te recuerda que puedes pedirle tu año.\nGracias por acompañar a ALFA en sus primeras 82 versiones. ¡Feliz año nuevo! 🥂',
