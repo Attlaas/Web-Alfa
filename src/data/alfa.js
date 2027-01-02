@@ -16,7 +16,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 
-export const VERSION = '0.83.0-beta «También en el móvil»';
+export const VERSION = '0.84.0-beta «¿Cuánto falta?»';
 
 // ─── Ajustes que tiene que rellenar Atlas ──────────────────────────────────────────────
 // Enlace de donación (Ko-fi, PayPal.me, Buy Me a Coffee…). Mientras esté vacío, el botón
@@ -48,7 +48,7 @@ export const IMAGES = {
 };
 
 export const HERO_STATS = [
-  { value: '83', label: 'versiones entregadas' },
+  { value: '84', label: 'versiones entregadas' },
   { value: '15.839', label: 'líneas de código Python' },
   { value: '77', label: 'módulos propios' },
   { value: '0', label: 'cuotas para el usuario' },
@@ -172,6 +172,12 @@ export const FUNDING_USE = [
 ];
 
 export const MILESTONES = [
+  {
+    version: '0.84.0-beta',
+    name: '«¿Cuánto falta?»',
+    status: 'entregada',
+    text: 'ALFA calcula Semana Santa, Carnaval, Pascua y el Día de la Madre de cada año, y te dice cuánto falta para los cumpleaños que recuerda.',
+  },
   {
     version: '0.83.0-beta',
     name: '«También en el móvil»',

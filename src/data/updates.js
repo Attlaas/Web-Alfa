@@ -3,6 +3,14 @@
 // y deja status: 'publicado'. Usa status: 'borrador' para ocultarla.
 export const UPDATES = [
   {
+    id: 'v0-84',
+    title: 'ALFA 0.84.0-beta «¿Cuánto falta?»',
+    body: 'Pregúntale a ALFA «¿cuánto queda para Semana Santa?» o «¿qué día cae el Viernes Santo?». Las fiestas que cambian de día cada año (Semana Santa, Carnaval, Pascua, el Día de la Madre) las calcula el código, así que no se equivoca.\nY si le has contado cuándo es el cumpleaños de tu madre, «¿cuánto falta para el cumpleaños de mi madre?» te dice la fecha y los días que quedan. En el PC y en el móvil.',
+    tag: 'versión',
+    published_date: '2027-01-02',
+    status: 'publicado',
+  },
+  {
     id: 'v0-83',
     title: 'ALFA 0.83.0-beta «También en el móvil»',
     body: '¡Feliz 2027! Ahora también el móvil felicita los días señalados: el Año Nuevo, Reyes, Nochebuena, Navidad y Nochevieja llegan como un aviso al día, junto a los cumpleaños que ALFA recuerda.\nHoy te recordará que puedes preguntarle «¿cómo fue mi 2026?». Y si le dijiste «no me avises de los cumpleaños», tampoco te felicitará las fiestas.',
